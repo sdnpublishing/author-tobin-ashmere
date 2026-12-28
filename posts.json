@@ -1,0 +1,28 @@
+[
+ {
+  "title": "Artificial Intelligence in Science Fiction: What the Genre Got Right",
+  "body": "<p>Science fiction has been imagining artificial intelligence since before the field of AI research existed. The genre's track record on the specific details is mixed — it famously failed to predict the internet in anything like its actual form — but its exploration of the philosophical and social dimensions of machine intelligence has been remarkably prescient.</p><p>The questions that dominated early AI research — can machines think? what is the relationship between intelligence and consciousness? — were being explored in fiction decades before they appeared in academic journals. Philip K. Dick's central preoccupation, from <em>Do Androids Dream of Electric Sheep?</em> through dozens of short stories, was precisely the question of what distinguishes a genuine human from a perfect simulation of one — a question that the development of large language models has made suddenly, uncomfortably practical.</p><p>Asimov's Three Laws of Robotics — designed to ensure robots act safely and beneficially — turned out to be a more prescient research programme than their fictional context suggested. The field of AI alignment, which attempts to ensure that AI systems pursue goals aligned with human values, is grappling with exactly the problems Asimov explored narratively: the difficulty of specifying values precisely enough that intelligent optimisers cannot find unexpected and undesirable ways to satisfy them.</p><p>What SF has been less successful at predicting is the form that AI would actually take. Almost no SF envisioned AI as a statistical pattern-matching system trained on text — the dominant paradigm of contemporary AI. The AIs of fiction are almost invariably purposeful, agentive, and in some sense understanding what they process. The reality — enormously capable systems with no understanding whatsoever — is stranger, and in some ways more concerning, than the fictional versions.</p>",
+  "publish_date": "2026-04-20",
+  "genre": "Science Fiction",
+  "url": "articles/artificial-intelligence-in-science-fiction-what-the-genre-got-right.html"
+ },
+ {
+  "title": "The First Triage",
+  "body": "<p>Triage comes from the French verb trier, to sort, and it was a word for sorting wool and coffee beans before it was a word for sorting people. The medical use is usually traced to the Napoleonic wars and the surgeon Dominique-Jean Larrey, who is credited with a principle that was radical at the time: treat the wounded according to how badly they need it, and pay no attention to rank.</p><p>That second half is the part worth staying with. Sorting people is easy to do and easy to defend. The argument is always about the rule. Need? Chance of survival? Usefulness afterwards? Each one sounds sensible until you picture who it leaves on the ground.</p><p>Give the job to a machine and the argument does not go away. It moves somewhere you cannot hear it. Someone still chose the rule, wrote it down, tested it on last year's figures and went home. By the time the answer reaches a corridor full of people it looks like arithmetic.</p><p>Loss of Containment is a novel, so it is not going to tell you which rule is right. It is interested in the corridor.</p>",
+  "publish_date": "2026-12-24",
+  "genre": "Science Fiction",
+  "url": "articles/the-first-triage.html"
+ },
+ {
+  "title": "Fourteen Years of Coupons",
+  "body": "<p>Food rationing in Britain began in January 1940 and did not fully end until July 1954. The last thing to come off the ration was meat, nine years after the war it was meant for.</p><p>I mention it because stories about collapse tend to be in a hurry. The lights go out, the shops are stripped, and by the weekend somebody has a crossbow. Real shortage is mostly paper. It is a book of coupons, a queue, a neighbour who seems to have eggs, and a child who has never seen a banana and is not sure what all the fuss was about.</p><p>People can live like that for a very long time. They fall in love, hold grudges, cheat a little. For a novelist that is far richer ground than the crossbow, because in the queue everybody still has to look at one another.</p>",
+  "publish_date": "2027-01-15",
+  "genre": "Science Fiction"
+ },
+ {
+  "title": "On Naming Machines",
+  "body": "<p>You would think naming an artificial intelligence would be the fun part.</p><p>Give it a human name and readers wait for it to fall in love or murder somebody. Give it an acronym and you must decide what the letters stand for, at which point you are doing the paperwork of an imaginary government department on a Sunday afternoon. Give it a number and three chapters later nobody can remember which number it was, including you.</p><p>The acronym usually wins. Then you discover, very late, that it spells something unfortunate in Portuguese.</p>",
+  "publish_date": "2027-02-11",
+  "genre": "Science Fiction"
+ }
+]

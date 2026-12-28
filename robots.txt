@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sdnpublishing.github.io/author-tobin-ashmere/sitemap.xml
